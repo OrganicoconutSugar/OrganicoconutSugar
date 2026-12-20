@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="320" viewBox="0 0 900 320" role="img" aria-label="Fairuz Addailamy Harits">
+  <defs>
+    <linearGradient id="heroBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#17122B"/>
+      <stop offset="55%" stop-color="#111118"/>
+      <stop offset="100%" stop-color="#1E1338"/>
+    </linearGradient>
+    <clipPath id="heroClip">
+      <rect x="6" y="6" width="884" height="304" rx="22"/>
+    </clipPath>
+  </defs>
+
+  <!-- Neo-Brutalist Hard Shadow + Frame -->
+  <rect x="10" y="10" width="884" height="304" rx="22" fill="#09090B"/>
+  <rect x="6" y="6" width="884" height="304" rx="22" fill="url(#heroBg)" stroke="#C8F542" stroke-width="2.5"/>
+
+  <!-- Geometric Bauhaus / Neo-Brutalist Shapes (Right Side) -->
+  <g clip-path="url(#heroClip)">
+    <!-- Subtle dot grid -->
+    <g opacity="0.16" fill="#FFFFFF">
+      <circle cx="580" cy="40" r="1.6"/><circle cx="612" cy="40" r="1.6"/><circle cx="644" cy="40" r="1.6"/><circle cx="676" cy="40" r="1.6"/><circle cx="708" cy="40" r="1.6"/><circle cx="740" cy="40" r="1.6"/><circle cx="772" cy="40" r="1.6"/><circle cx="804" cy="40" r="1.6"/><circle cx="836" cy="40" r="1.6"/><circle cx="868" cy="40" r="1.6"/><circle cx="580" cy="74" r="1.6"/><circle cx="612" cy="74" r="1.6"/><circle cx="644" cy="74" r="1.6"/><circle cx="676" cy="74" r="1.6"/><circle cx="708" cy="74" r="1.6"/><circle cx="740" cy="74" r="1.6"/><circle cx="772" cy="74" r="1.6"/><circle cx="804" cy="74" r="1.6"/><circle cx="836" cy="74" r="1.6"/><circle cx="868" cy="74" r="1.6"/><circle cx="580" cy="108" r="1.6"/><circle cx="612" cy="108" r="1.6"/><circle cx="644" cy="108" r="1.6"/><circle cx="676" cy="108" r="1.6"/><circle cx="708" cy="108" r="1.6"/><circle cx="740" cy="108" r="1.6"/><circle cx="772" cy="108" r="1.6"/><circle cx="804" cy="108" r="1.6"/><circle cx="836" cy="108" r="1.6"/><circle cx="868" cy="108" r="1.6"/><circle cx="580" cy="142" r="1.6"/><circle cx="612" cy="142" r="1.6"/><circle cx="644" cy="142" r="1.6"/><circle cx="676" cy="142" r="1.6"/><circle cx="708" cy="142" r="1.6"/><circle cx="740" cy="142" r="1.6"/><circle cx="772" cy="142" r="1.6"/><circle cx="804" cy="142" r="1.6"/><circle cx="836" cy="142" r="1.6"/><circle cx="868" cy="142" r="1.6"/><circle cx="580" cy="176" r="1.6"/><circle cx="612" cy="176" r="1.6"/><circle cx="644" cy="176" r="1.6"/><circle cx="676" cy="176" r="1.6"/><circle cx="708" cy="176" r="1.6"/><circle cx="740" cy="176" r="1.6"/><circle cx="772" cy="176" r="1.6"/><circle cx="804" cy="176" r="1.6"/><circle cx="836" cy="176" r="1.6"/><circle cx="868" cy="176" r="1.6"/><circle cx="580" cy="210" r="1.6"/><circle cx="612" cy="210" r="1.6"/><circle cx="644" cy="210" r="1.6"/><circle cx="676" cy="210" r="1.6"/><circle cx="708" cy="210" r="1.6"/><circle cx="740" cy="210" r="1.6"/><circle cx="772" cy="210" r="1.6"/><circle cx="804" cy="210" r="1.6"/><circle cx="836" cy="210" r="1.6"/><circle cx="868" cy="210" r="1.6"/><circle cx="580" cy="244" r="1.6"/><circle cx="612" cy="244" r="1.6"/><circle cx="644" cy="244" r="1.6"/><circle cx="676" cy="244" r="1.6"/><circle cx="708" cy="244" r="1.6"/><circle cx="740" cy="244" r="1.6"/><circle cx="772" cy="244" r="1.6"/><circle cx="804" cy="244" r="1.6"/><circle cx="836" cy="244" r="1.6"/><circle cx="868" cy="244" r="1.6"/><circle cx="580" cy="278" r="1.6"/><circle cx="612" cy="278" r="1.6"/><circle cx="644" cy="278" r="1.6"/><circle cx="676" cy="278" r="1.6"/><circle cx="708" cy="278" r="1.6"/><circle cx="740" cy="278" r="1.6"/><circle cx="772" cy="278" r="1.6"/><circle cx="804" cy="278" r="1.6"/><circle cx="836" cy="278" r="1.6"/><circle cx="868" cy="278" r="1.6"/>
+    </g>
+
+    <!-- Concentric rings -->
+    <circle cx="810" cy="240" r="115" fill="none" stroke="#5B3DF5" stroke-width="2" opacity="0.5"/>
+    <circle cx="810" cy="240" r="85" fill="none" stroke="#C8F542" stroke-width="2" opacity="0.35"/>
+
+    <!-- Violet rounded square -->
+    <rect x="650" y="120" width="118" height="118" rx="24" fill="#5B3DF5" stroke="#09090B" stroke-width="3" transform="rotate(-8 709 179)"/>
+
+    <!-- Acid Lime circle -->
+    <circle cx="775" cy="148" r="56" fill="#C8F542" stroke="#09090B" stroke-width="3"/>
+
+    <!-- Hot Pink quarter-circle with 4-point sparkle -->
+    <circle cx="848" cy="268" r="68" fill="#FF6B9D" stroke="#09090B" stroke-width="3"/>
+    <path d="M812 224 L817 239 L832 244 L817 249 L812 264 L807 249 L792 244 L807 239 Z" fill="#FFFFFF"/>
+
+    <!-- Coral squiggle accent -->
+    <path d="M615 268 Q630 250 645 268 T675 268 T705 268" fill="none" stroke="#FF5E36" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Status Pill (Top Right) -->
+  <g transform="translate(656, 30)">
+    <rect x="3" y="3" width="210" height="32" rx="16" fill="#09090B"/>
+    <rect x="0" y="0" width="210" height="32" rx="16" fill="#C8F542" stroke="#09090B" stroke-width="2"/>
+    <circle cx="18" cy="16" r="4.5" fill="#0B0B0F"/>
+    <text x="31" y="20" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="11" font-weight="800" fill="#0B0B0F" letter-spacing="0.8">OPEN TO COLLABORATION</text>
+  </g>
+
+  <!-- Left Content -->
+  <text x="42" y="52" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="12" font-weight="700" fill="#A5B4FC" letter-spacing="1.6">GITHUB.COM/ORGANICOCONUTSUGAR</text>
+
+  <text x="40" y="108" font-family="'Inter', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="44" font-weight="900" fill="#FFFFFF" letter-spacing="-1.2">Fairuz Addailamy</text>
+  <text x="40" y="156" font-family="'Inter', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="44" font-weight="900" fill="#C8F542" letter-spacing="-1.2">Harits.</text>
+
+  <text x="42" y="190" font-family="'Inter', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="700" fill="#E5E7EB">Network Engineer &amp; Fullstack Web Tinkerer</text>
+  <text x="42" y="214" font-family="'Inter', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="400" fill="#9CA3AF">Ngulik jaringan dari CLI Cisco &amp; MikroTik sampai bikin aplikasi web &amp; mobile fullstack.</text>
+
+  <!-- Role Pills -->
+  <g transform="translate(42, 232)">
+    <rect x="0" y="0" width="214" height="30" rx="15" fill="#231E3E" stroke="#5B3DF5" stroke-width="1.5"/>
+    <text x="16" y="19.5" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700" fill="#E0E7FF">⚡ MTCNA + MTCRE Certified</text>
+
+    <rect x="226" y="0" width="246" height="30" rx="15" fill="#1F2421" stroke="#C8F542" stroke-width="1.5"/>
+    <text x="242" y="19.5" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700" fill="#ECFCCB">🛠 Network &amp; Fullstack Builder</text>
+  </g>
+
+  <!-- Bottom Meta -->
+  <text x="42" y="290" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="11.5" font-weight="600" fill="#9CA3AF">ITB PalComTech · Palembang, Indonesia · fairuzportfolio.vercel.app</text>
+</svg>

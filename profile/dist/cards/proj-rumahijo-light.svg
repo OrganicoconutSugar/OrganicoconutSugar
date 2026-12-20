@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="296" height="244" viewBox="0 0 296 244" role="img" aria-label="RumahIjo">
+  <defs>
+    <clipPath id="clip-rumahijo-light">
+      <rect x="6" y="6" width="280" height="228" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <!-- Neo-Brutalist Hard Shadow -->
+  <rect x="10" y="10" width="280" height="228" rx="18" fill="#111115"/>
+
+  <!-- Split-Tone Card Body -->
+  <g clip-path="url(#clip-rumahijo-light)">
+    <!-- Top Vivid Banner -->
+    <rect x="6" y="6" width="280" height="104" fill="#5B3DF5"/>
+    <rect x="196" y="24" width="66" height="66" rx="14" fill="none" stroke="#FFFFFF" stroke-width="2" opacity="0.18" transform="rotate(12 229 57)"/>
+    <text x="26" y="88" font-family="'Inter', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="68" font-weight="900" fill="#FFFFFF" letter-spacing="-3">R</text>
+
+    <!-- Circular Arrow Button -->
+    <circle cx="256" cy="36" r="16" fill="#0B0B0F"/>
+    <text x="256" y="41" text-anchor="middle" font-family="'Inter', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="900" fill="#FFFFFF">↗</text>
+
+    <!-- Divider -->
+    <line x1="6" y1="110" x2="286" y2="110" stroke="#09090B" stroke-width="2.2"/>
+
+    <!-- Lower Neutral Surface -->
+    <rect x="6" y="110" width="280" height="124" fill="#FFFFFF"/>
+  </g>
+
+  <!-- Outer Crisp Border -->
+  <rect x="6" y="6" width="280" height="228" rx="18" fill="none" stroke="#111115" stroke-width="2.2"/>
+
+  <!-- Card Text -->
+  <text x="22" y="138" font-family="'Inter', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="17" font-weight="900" fill="#111115" letter-spacing="-0.3">RumahIjo</text>
+  <text x="22" y="160" font-family="'Inter', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#52525B">Portal digital kost &amp; penyewa: cari kamar,</text>
+  <text x="22" y="177" font-family="'Inter', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#52525B">kelola sewa, tagihan &amp; bukti bayar.</text>
+
+  <!-- Footer Metadata -->
+  <text x="22" y="214" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700" fill="#71717A">★ 2 · PHP · Laravel 13 · React</text>
+  <rect x="222" y="198" width="50" height="22" rx="11" fill="#F4F4F7" stroke="#111115" stroke-width="1.4"/>
+         <text x="247" y="213" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="10" font-weight="800" fill="#52525B">REPO</text>
+</svg>

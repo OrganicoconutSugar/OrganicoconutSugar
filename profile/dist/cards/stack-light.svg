@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="292" viewBox="0 0 900 292" role="img" aria-label="Tech Stack">
+  <defs>
+    <clipPath id="stackClip-light">
+      <rect x="6" y="6" width="884" height="276" rx="20"/>
+    </clipPath>
+  </defs>
+
+  
+    <rect x="10" y="10" width="884" height="276" rx="20" fill="#111115" />
+    <rect x="6" y="6" width="884" height="276" rx="20" fill="#FFFFFF" stroke="#111115" stroke-width="2.2" />
+  
+
+  <!-- Coral Decorative Corner Arc (signature reference touch) -->
+  <g clip-path="url(#stackClip-light)">
+    <circle cx="888" cy="24" r="64" fill="#FF5E36" stroke="#09090B" stroke-width="2.5"/>
+    <circle cx="888" cy="24" r="34" fill="none" stroke="#FFFFFF" stroke-width="2" opacity="0.5"/>
+  </g>
+
+  <text x="28" y="38" font-family="'Inter', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="900" fill="#111115" letter-spacing="-0.4">Tech stack</text>
+  <text x="148" y="37" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700" fill="#52525B">22 tools · daily drivers</text>
+
+  
+        <rect x="28" y="64" width="8" height="24" rx="4" fill="#C8F542" stroke="#09090B" stroke-width="1.2"/>
+        <text x="44" y="80" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="11" font-weight="900" fill="#111115" letter-spacing="0.8">NETWORKING</text>
+        <text x="172" y="80" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#71717A">5</text>
+        
+            <rect x="196" y="62" width="91" height="28" rx="8" fill="#F4F4F7" stroke="#111115" stroke-width="1.5"/>
+            <text x="241.5" y="80" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#111115">MikroTik</text>
+          
+            <rect x="295" y="62" width="100" height="28" rx="8" fill="#F4F4F7" stroke="#111115" stroke-width="1.5"/>
+            <text x="345" y="80" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#111115">Cisco CLI</text>
+          
+            <rect x="403" y="62" width="83" height="28" rx="8" fill="#F4F4F7" stroke="#111115" stroke-width="1.5"/>
+            <text x="444.5" y="80" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#111115">Routing</text>
+          
+            <rect x="494" y="62" width="66" height="28" rx="8" fill="#F4F4F7" stroke="#111115" stroke-width="1.5"/>
+            <text x="527" y="80" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#111115">Linux</text>
+          
+            <rect x="568" y="62" width="74" height="28" rx="8" fill="#F4F4F7" stroke="#111115" stroke-width="1.5"/>
+            <text x="605" y="80" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#111115">Docker</text>
+          
+      
+        <rect x="28" y="114" width="8" height="24" rx="4" fill="#5B3DF5" stroke="#09090B" stroke-width="1.2"/>
+        <text x="44" y="130" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="11" font-weight="900" fill="#111115" letter-spacing="0.8">FRONTEND</text>
+        <text x="172" y="130" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#71717A">6</text>
+        
+            <rect x="196" y="112" width="66" height="28" rx="8" fill="#F4F4F7" stroke="#111115" stroke-width="1.5"/>
+            <text x="229" y="130" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#111115">React</text>
+          
+            <rect x="270" y="112" width="108" height="28" rx="8" fill="#F4F4F7" stroke="#111115" stroke-width="1.5"/>
+            <text x="324" y="130" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#111115">TypeScript</text>
+          
+            <rect x="386" y="112" width="108" height="28" rx="8" fill="#F4F4F7" stroke="#111115" stroke-width="1.5"/>
+            <text x="440" y="130" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#111115">JavaScript</text>
+          
+            <rect x="502" y="112" width="91" height="28" rx="8" fill="#F4F4F7" stroke="#111115" stroke-width="1.5"/>
+            <text x="547.5" y="130" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#111115">Tailwind</text>
+          
+            <rect x="601" y="112" width="64" height="28" rx="8" fill="#F4F4F7" stroke="#111115" stroke-width="1.5"/>
+            <text x="633" y="130" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#111115">Vite</text>
+          
+            <rect x="673" y="112" width="91" height="28" rx="8" fill="#F4F4F7" stroke="#111115" stroke-width="1.5"/>
+            <text x="718.5" y="130" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#111115">HTML/CSS</text>
+          
+      
+        <rect x="28" y="164" width="8" height="24" rx="4" fill="#14B8A6" stroke="#09090B" stroke-width="1.2"/>
+        <text x="44" y="180" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="11" font-weight="900" fill="#111115" letter-spacing="0.8">BACKEND &amp; APP</text>
+        <text x="172" y="180" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#71717A">5</text>
+        
+            <rect x="196" y="162" width="83" height="28" rx="8" fill="#F4F4F7" stroke="#111115" stroke-width="1.5"/>
+            <text x="237.5" y="180" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#111115">Laravel</text>
+          
+            <rect x="287" y="162" width="64" height="28" rx="8" fill="#F4F4F7" stroke="#111115" stroke-width="1.5"/>
+            <text x="319" y="180" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#111115">PHP</text>
+          
+            <rect x="359" y="162" width="83" height="28" rx="8" fill="#F4F4F7" stroke="#111115" stroke-width="1.5"/>
+            <text x="400.5" y="180" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#111115">Node.js</text>
+          
+            <rect x="450" y="162" width="83" height="28" rx="8" fill="#F4F4F7" stroke="#111115" stroke-width="1.5"/>
+            <text x="491.5" y="180" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#111115">Flutter</text>
+          
+            <rect x="541" y="162" width="64" height="28" rx="8" fill="#F4F4F7" stroke="#111115" stroke-width="1.5"/>
+            <text x="573" y="180" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#111115">Dart</text>
+          
+      
+        <rect x="28" y="214" width="8" height="24" rx="4" fill="#FF5E36" stroke="#09090B" stroke-width="1.2"/>
+        <text x="44" y="230" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="11" font-weight="900" fill="#111115" letter-spacing="0.8">DATA &amp; TOOLS</text>
+        <text x="172" y="230" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#71717A">6</text>
+        
+            <rect x="196" y="212" width="91" height="28" rx="8" fill="#F4F4F7" stroke="#111115" stroke-width="1.5"/>
+            <text x="241.5" y="230" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#111115">Supabase</text>
+          
+            <rect x="295" y="212" width="66" height="28" rx="8" fill="#F4F4F7" stroke="#111115" stroke-width="1.5"/>
+            <text x="328" y="230" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#111115">MySQL</text>
+          
+            <rect x="369" y="212" width="108" height="28" rx="8" fill="#F4F4F7" stroke="#111115" stroke-width="1.5"/>
+            <text x="423" y="230" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#111115">PostgreSQL</text>
+          
+            <rect x="485" y="212" width="64" height="28" rx="8" fill="#F4F4F7" stroke="#111115" stroke-width="1.5"/>
+            <text x="517" y="230" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#111115">Git</text>
+          
+            <rect x="557" y="212" width="74" height="28" rx="8" fill="#F4F4F7" stroke="#111115" stroke-width="1.5"/>
+            <text x="594" y="230" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#111115">Vercel</text>
+          
+            <rect x="639" y="212" width="66" height="28" rx="8" fill="#F4F4F7" stroke="#111115" stroke-width="1.5"/>
+            <text x="672" y="230" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#111115">Figma</text>
+          
+      
+</svg>

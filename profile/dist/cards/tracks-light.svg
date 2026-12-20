@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="444" height="310" viewBox="0 0 444 310" role="img" aria-label="Experience and Tracks">
+  
+    <rect x="10" y="10" width="428" height="294" rx="20" fill="#111115" />
+    <rect x="6" y="6" width="428" height="294" rx="20" fill="#FFFFFF" stroke="#111115" stroke-width="2.2" />
+  
+
+  <text x="28" y="38" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="11" font-weight="800" fill="#52525B" letter-spacing="1.4">WHAT I BUILD · 3 TRACKS</text>
+
+  <!-- Timeline Vertical Line -->
+  <line x1="36" y1="68" x2="36" y2="254" stroke="#111115" stroke-width="2" stroke-dasharray="4 4"/>
+
+  
+        <circle cx="36" cy="68" r="7" fill="#C8F542" stroke="#09090B" stroke-width="2"/>
+        <text x="56" y="72" font-family="'Inter', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="800" fill="#111115">Fullstack Web Development</text>
+        <text x="408" y="71" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="9.5" font-weight="700" fill="#71717A">2024 — PRESENT</text>
+        <text x="56" y="91" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#5B3DF5">Laravel 13 · React 19 · TypeScript · Node.js</text>
+        <text x="56" y="110" font-family="'Inter', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#52525B">Bangun POS, portal kost, agenda kuliah &amp; PWA modern.</text>
+      
+        <circle cx="36" cy="148" r="7" fill="#6D28D9" stroke="#09090B" stroke-width="2"/>
+        <text x="56" y="152" font-family="'Inter', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="800" fill="#111115">Mobile App Development</text>
+        <text x="408" y="151" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="9.5" font-weight="700" fill="#71717A">2025 — PRESENT</text>
+        <text x="56" y="171" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#5B3DF5">Flutter · Dart · Supabase · Firebase</text>
+        <text x="56" y="190" font-family="'Inter', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#52525B">Aplikasi Android &amp; Web lintas platform: LINAKAN &amp; JejakTim.</text>
+      
+        <circle cx="36" cy="228" r="7" fill="#FF5E36" stroke="#09090B" stroke-width="2"/>
+        <text x="56" y="232" font-family="'Inter', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="800" fill="#111115">Network Engineering</text>
+        <text x="408" y="231" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="9.5" font-weight="700" fill="#71717A">2023 — PRESENT</text>
+        <text x="56" y="251" font-family="'JetBrains Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#5B3DF5">MikroTik RouterOS · Cisco CLI · Routing</text>
+        <text x="56" y="270" font-family="'Inter', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#52525B">Konfigurasi routing, switching, firewall &amp; jaringan.</text>
+      
+</svg>
