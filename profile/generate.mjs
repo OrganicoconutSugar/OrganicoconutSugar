@@ -36,7 +36,7 @@ const PROFILE = {
   location: "Palembang, Indonesia",
   campus: "ITB PalComTech",
   website: "https://haritsjsx.pages.dev",
-  websiteLabel: "fairuzportfolio.vercel.app",
+  websiteLabel: "haritsjsx.pages.dev",
   githubUrl: `https://github.com/${USERNAME}`,
   email: "mailto:fairuzharits@gmail.com", // ganti dengan email asli kamu
   badges: [
