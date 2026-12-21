@@ -18,6 +18,7 @@ import { fileURLToPath } from "node:url";
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
 const CARDS_DIR = path.join(ROOT, "profile", "dist", "cards");
+const ICONS = JSON.parse(fs.readFileSync(path.join(__dirname, "icons.json"), "utf8"));
 
 fs.mkdirSync(CARDS_DIR, { recursive: true });
 
@@ -261,36 +262,57 @@ const PROFILE = {
       label: "NETWORKING",
       count: 5,
       color: "#C8F542",
-      items: ["MikroTik", "Cisco CLI", "Routing", "Linux", "Docker"],
+      items: [
+        { name: "MikroTik", icon: "mikrotik", color: "#111115", darkColor: "#FFFFFF" },
+        { name: "Cisco", icon: "cisco", color: "#1BA0D7" },
+        { name: "Linux", icon: "linux", color: "#111115", darkColor: "#FCC624" },
+        { name: "Ubuntu", icon: "ubuntu", color: "#E95420" },
+        { name: "Docker", icon: "docker", color: "#2496ED" },
+      ],
     },
     {
-      label: "FRONTEND",
-      count: 6,
+      label: "WEB & MOBILE",
+      count: 12,
       color: "#5B3DF5",
-      items: ["React", "TypeScript", "JavaScript", "Tailwind", "Vite", "HTML/CSS"],
-    },
-    {
-      label: "BACKEND & APP",
-      count: 5,
-      color: "#14B8A6",
-      items: ["Laravel", "PHP", "Node.js", "Flutter", "Dart"],
+      items: [
+        { name: "React", icon: "react", color: "#0EA5E9", darkColor: "#61DAFB" },
+        { name: "Laravel", icon: "laravel", color: "#FF2D20" },
+        { name: "Flutter", icon: "flutter", color: "#02569B", darkColor: "#54C5F8" },
+        { name: "Dart", icon: "dart", color: "#0175C2", darkColor: "#38BDF8" },
+        { name: "TypeScript", icon: "typescript", color: "#3178C6" },
+        { name: "JavaScript", icon: "javascript", color: "#D97706", darkColor: "#F7DF1E" },
+        { name: "PHP", icon: "php", color: "#777BB4", darkColor: "#A5B4FC" },
+        { name: "Node.js", icon: "nodedotjs", color: "#339933", darkColor: "#5FA04E" },
+        { name: "Tailwind CSS", icon: "tailwindcss", color: "#06B6D4" },
+        { name: "Vite", icon: "vite", color: "#646CFF", darkColor: "#818CF8" },
+        { name: "HTML5", icon: "html5", color: "#E34F26" },
+        { name: "CSS", icon: "css", color: "#663399", darkColor: "#A855F7" },
+      ],
     },
     {
       label: "DATA & TOOLS",
-      count: 6,
+      count: 7,
       color: "#FF5E36",
-      items: ["Supabase", "MySQL", "PostgreSQL", "Git", "Vercel", "Figma"],
+      items: [
+        { name: "Supabase", icon: "supabase", color: "#16A34A", darkColor: "#3ECF8E" },
+        { name: "MySQL", icon: "mysql", color: "#4479A1", darkColor: "#60A5FA" },
+        { name: "PostgreSQL", icon: "postgresql", color: "#4169E1", darkColor: "#60A5FA" },
+        { name: "Git", icon: "git", color: "#F05032" },
+        { name: "GitHub", icon: "github", color: "#111115", darkColor: "#FFFFFF" },
+        { name: "Vercel", icon: "vercel", color: "#111115", darkColor: "#FFFFFF" },
+        { name: "Figma", icon: "figma", color: "#F24E1E" },
+      ],
     },
   ],
   socials: [
-    { slug: "github", label: "GitHub", handle: "@OrganicoconutSugar", accent: "#C8F542", url: `https://github.com/${USERNAME}` },
-    { slug: "portfolio", label: "Portfolio", handle: "Live Web Portfolio", accent: "#5B3DF5", url: "haritsjsx.pages.dev" },
-    { slug: "linkedin", label: "LinkedIn", handle: "Fairuz Addailamy", accent: "#0A66C2", url: "https://linkedin.com/addailamy" },
-    { slug: "instagram", label: "Instagram", handle: "@organicoconutsugar", accent: "#FF6B9D", url: "https://instagram.com/__addailamy" },
-    { slug: "whatsapp", label: "WhatsApp", handle: "Say hi on WA", accent: "#25D366", url: "https://wa.me/085117473635" },
-    { slug: "discord", label: "Discord", handle: "Let's hang out", accent: "#5865F2", url: "https://discord.com/" },
-    { slug: "vercel", label: "Vercel", handle: "Live deployments", accent: "#14B8A6", url: "haritsjsx.pages.dev" },
-    { slug: "email", label: "Email", handle: "Get in touch", accent: "#FF5E36", url: "mailto:fairuzharits@gmail.com" },
+    { slug: "github", icon: "github", label: "GitHub", handle: "@OrganicoconutSugar", accent: "#C8F542", url: `https://github.com/${USERNAME}` },
+    { slug: "portfolio", icon: "globe", label: "Portfolio", handle: "haritsjsx.pages.dev", accent: "#5B3DF5", url: "https://haritsjsx.pages.dev" },
+    { slug: "linkedin", icon: "linkedin", label: "LinkedIn", handle: "Fairuz Addailamy", accent: "#0A66C2", url: "https://linkedin.com/in/addailamy" },
+    { slug: "instagram", icon: "instagram", label: "Instagram", handle: "@__addailamy", accent: "#FF6B9D", url: "https://instagram.com/__addailamy" },
+    { slug: "whatsapp", icon: "whatsapp", label: "WhatsApp", handle: "Say hi on WA", accent: "#25D366", url: "https://wa.me/6285117473635" },
+    { slug: "discord", icon: "discord", label: "Discord", handle: "Let's hang out", accent: "#5865F2", url: "https://discord.com/" },
+    { slug: "vercel", icon: "vercel", label: "Vercel", handle: "Live deployments", accent: "#14B8A6", url: "https://haritsjsx.pages.dev" },
+    { slug: "email", icon: "gmail", label: "Email", handle: "fairuzharits@gmail", accent: "#FF5E36", url: "mailto:fairuzharits@gmail.com" },
   ],
 };
 
@@ -921,34 +943,48 @@ function genRecentCard(item, mode) {
   writeSvg(`${item.slug}-${mode}.svg`, svg);
 }
 
-// K. TECH STACK BENTO CARD (900 x 292, Dark & Light)
+function renderIcon(slug, x, y, size, fill) {
+  const d = ICONS[slug];
+  if (!d) return "";
+  const scale = (size / 24).toFixed(4);
+  return `<g transform="translate(${x}, ${y}) scale(${scale})"><path d="${d}" fill="${fill}"/></g>`;
+}
+
+// K. TECH STACK BENTO CARD (900 x 268, Dark & Light — Logo Tiles Only)
 function genTechStack(mode) {
   const t = themeTokens(mode);
   const w = 900;
-  const h = 292;
+  const h = 268;
   const clipId = `stackClip-${mode}`;
+  const totalTools = PROFILE.stack.reduce((acc, g) => acc + g.items.length, 0);
 
   const rowsSvg = PROFILE.stack
     .map((group, gi) => {
-      const y = 78 + gi * 50;
-      let cx = 196;
-      const pills = group.items
-        .map((item) => {
-          const pw = Math.max(64, Math.round(item.length * 8.4 + 24));
-          const x = cx;
-          cx += pw + 8;
+      const y = 70 + gi * 60;
+      const tileSize = 42;
+      const gap = 10;
+      const startX = 194;
+
+      const tiles = group.items
+        .map((item, ii) => {
+          const x = startX + ii * (tileSize + gap);
+          const iconFill = mode === "dark" && item.darkColor ? item.darkColor : item.color;
           return `
-            <rect x="${x}" y="${y - 16}" width="${pw}" height="28" rx="8" fill="${t.pillBg}" stroke="${t.pillBorder}" stroke-width="1.5"/>
-            <text x="${x + pw / 2}" y="${y + 2}" text-anchor="middle" font-family="${FONT_MONO}" font-size="11" font-weight="700" fill="${t.text}">${esc(item)}</text>
+            <g>
+              <title>${esc(item.name)}</title>
+              <rect x="${x + 2}" y="${y + 2}" width="${tileSize}" height="${tileSize}" rx="11" fill="${t.shadow}"/>
+              <rect x="${x}" y="${y}" width="${tileSize}" height="${tileSize}" rx="11" fill="${t.pillBg}" stroke="${t.pillBorder}" stroke-width="1.6"/>
+              ${renderIcon(item.icon, x + 10, y + 10, 22, iconFill)}
+            </g>
           `;
         })
         .join("");
 
       return `
-        <rect x="28" y="${y - 14}" width="8" height="24" rx="4" fill="${group.color}" stroke="#09090B" stroke-width="1.2"/>
-        <text x="44" y="${y + 2}" font-family="${FONT_MONO}" font-size="11" font-weight="900" fill="${t.text}" letter-spacing="0.8">${esc(group.label)}</text>
-        <text x="172" y="${y + 2}" text-anchor="end" font-family="${FONT_MONO}" font-size="11" font-weight="700" fill="${t.faint}">${group.count}</text>
-        ${pills}
+        <rect x="28" y="${y + 9}" width="8" height="24" rx="4" fill="${group.color}" stroke="#09090B" stroke-width="1.2"/>
+        <text x="44" y="${y + 25}" font-family="${FONT_MONO}" font-size="11" font-weight="900" fill="${t.text}" letter-spacing="0.8">${esc(group.label)}</text>
+        <text x="174" y="${y + 25}" text-anchor="end" font-family="${FONT_MONO}" font-size="11" font-weight="700" fill="${t.faint}">${group.count}</text>
+        ${tiles}
       `;
     })
     .join("");
@@ -956,7 +992,7 @@ function genTechStack(mode) {
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img" aria-label="Tech Stack">
   <defs>
     <clipPath id="${clipId}">
-      <rect x="6" y="6" width="884" height="276" rx="20"/>
+      <rect x="6" y="6" width="884" height="252" rx="20"/>
     </clipPath>
   </defs>
 
@@ -968,27 +1004,29 @@ function genTechStack(mode) {
     <circle cx="888" cy="24" r="34" fill="none" stroke="#FFFFFF" stroke-width="2" opacity="0.5"/>
   </g>
 
-  <text x="28" y="38" font-family="${FONT_SANS}" font-size="20" font-weight="900" fill="${t.text}" letter-spacing="-0.4">Tech stack</text>
-  <text x="148" y="37" font-family="${FONT_MONO}" font-size="11.5" font-weight="700" fill="${t.muted}">22 tools · daily drivers</text>
+  <text x="28" y="40" font-family="${FONT_SANS}" font-size="20" font-weight="900" fill="${t.text}" letter-spacing="-0.4">Tech stack</text>
+  <text x="148" y="39" font-family="${FONT_MONO}" font-size="11.5" font-weight="700" fill="${t.muted}">${totalTools} tools · daily drivers</text>
 
   ${rowsSvg}
 </svg>`;
   writeSvg(`stack-${mode}.svg`, svg);
 }
 
-// L. SOCIAL CONNECT PILLS (222 x 76, Dark & Light)
+// L. SOCIAL CONNECT PILLS (222 x 76, Dark & Light — Official Brand Logos)
 function genSocialCard(s, mode) {
   const t = themeTokens(mode);
   const w = 222;
   const h = 76;
+  const lightAccent = ["#C8F542", "#14B8A6", "#FF6B9D", "#25D366"].includes(s.accent);
+  const iconInk = lightAccent ? "#0B0B0F" : "#FFFFFF";
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img" aria-label="${esc(s.label)}">
   ${neoCardShell({ w, h, r: 14, fill: t.bg, stroke: t.border, shadow: t.shadow, shadowOffset: 3 })}
 
-  <rect x="18" y="20" width="32" height="32" rx="9" fill="${s.accent}" stroke="#09090B" stroke-width="1.8"/>
-  <text x="34" y="41" text-anchor="middle" font-family="${FONT_SANS}" font-size="15" font-weight="900" fill="${s.accent === "#C8F542" || s.accent === "#14B8A6" || s.accent === "#FF6B9D" ? "#0B0B0F" : "#FFFFFF"}">${esc(s.label[0])}</text>
+  <rect x="17" y="19" width="34" height="34" rx="9" fill="${s.accent}" stroke="#09090B" stroke-width="1.8"/>
+  ${renderIcon(s.icon, 25, 27, 18, iconInk)}
 
-  <text x="60" y="34" font-family="${FONT_SANS}" font-size="14" font-weight="800" fill="${t.text}">${esc(s.label)}</text>
-  <text x="60" y="51" font-family="${FONT_MONO}" font-size="10" font-weight="600" fill="${t.muted}">${esc(s.handle)}</text>
+  <text x="61" y="34" font-family="${FONT_SANS}" font-size="14" font-weight="800" fill="${t.text}">${esc(s.label)}</text>
+  <text x="61" y="51" font-family="${FONT_MONO}" font-size="10" font-weight="600" fill="${t.muted}">${esc(s.handle)}</text>
 
   <text x="198" y="42" text-anchor="end" font-family="${FONT_SANS}" font-size="14" font-weight="900" fill="${t.faint}">↗</text>
 </svg>`;
